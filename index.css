@@ -1,48 +1,35 @@
-
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #f4f1e8;
-    color: #333;
-}
-
-
+    color: #333;}
 header {
     background-color: #263c2b;
     color: white;
     padding: 20px;
     text-align: center;
     position: sticky;
-    top: 0;
-}
-
-
+    top: 0;}
 header h1 {
-    margin: 0 0 15px;
+    margin: 0 0 0;
     font-size: 30px;
     letter-spacing: 2px;
 }
-
-
 .buttons {
     display: flex;
     justify-content: center;
-    gap: 25px;
-}
-
-.buttons a {
+    gap: 10px;
+}.buttons a {
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 15px;
     text-transform: uppercase;
-    padding: 10px 15px;
+    padding: 5px 10px;
 }
-
 .buttons a:hover {
     background-color: #78916d;
     border-radius: 5px;
 }
-
 
 main {
     max-width: 1000px;
@@ -71,13 +58,34 @@ main h2 {
     color: #263c2b;
     margin-top: 30px;
 }
-
-
 footer {
     background-color: #263c2b;
     color: white;
     text-align: center;
     padding: 15px;
 }
+.welcome{
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #e8f0e5;
+}
+.welcome h2{
+    color: #234b35;
+    font-size: 1.6;
+    margin-top: 25px;
 
+}
+.welcome p{
+    font-size: 10;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+.welcome a{
+    display: inline-block;
+    background-color: #234b35;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
 
